@@ -2,6 +2,7 @@ import {useEffect,useRef,useState} from 'react';
 import {Routes,Route,NavLink,Link,useParams,useLocation} from 'react-router-dom';
 import {WA,PHONES,EMAIL,SOCIAL,hero,team,services} from './data.js';
 import {products,categories,brands} from './produits.js';
+import {applyMeta} from './seo.js';
 import {home as homePhotos,about as aboutPhotos,realisations as realPhotos} from './photos.js';
 
 const Img=({src,alt="",className=""})=>{const[e,setE]=useState(false);
@@ -19,7 +20,7 @@ ig:<svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 
 const Socials=()=><div className="soc">{[["fb","facebook","Facebook"],["tt","tiktok","TikTok"],["ig","instagram","Instagram"]].map(([i,k,l])=><a key={k} href={SOCIAL[k]} target="_blank" rel="noreferrer" aria-label={l}><Icon n={i}/></a>)}</div>;
 
 function Layout({children}){const[o,setO]=useState(false);const{pathname}=useLocation();
- useEffect(()=>{setO(false);window.scrollTo(0,0)},[pathname]);
+ useEffect(()=>{setO(false);window.scrollTo(0,0);applyMeta(pathname,services)},[pathname]);
  const L=[["/","Accueil"],["/services","Nos services"],["/equipements","Équipements"],["/realisations","Réalisations"],["/a-propos","À propos"],["/contact","Contact"]];
  return <>
  <header className="hd"><Link to="/" className="brand"><Img src="logo.png" alt="Ndao Electro-Tech" className="logo"/><b>NDAO <i>ELECTRO-TECH</i></b></Link>
