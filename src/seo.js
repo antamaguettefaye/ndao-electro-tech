@@ -1,5 +1,5 @@
 // ===== SEO : changez SITE par l'adresse définitive du site (sans "/" final) =====
-export const SITE="https://anta-maguette-faye.vercel.app";
+export const SITE="https://ndao-electro-tech.vercel.app";
 export const NAME="Ndao Electro-Tech";
 const T=" | "+NAME;
 const base={
