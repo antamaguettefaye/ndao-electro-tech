@@ -82,7 +82,7 @@ function About(){return <><Page t="À propos" p="Ndao Electro-Tech : électrotec
  <section className="sec wrap two"><Reveal><h2>Une équipe polyvalente</h2><p>Ndao Electro-Tech intervient chez les particuliers, commerces et entreprises pour l'électricité, le froid et la climatisation, l'informatique, les réseaux, la vidéosurveillance et l'énergie solaire.</p><p>Notre priorité : un travail propre, des délais tenus et un interlocuteur qui répond. Remplacez ce texte par l'histoire de l'entreprise et les années d'expérience.</p></Reveal>
  <Reveal d={150}><Img src="dirigeant.jpg" alt="Le dirigeant" className="big"/></Reveal></section>
  <section className="sec dark"><div className="wrap"><Reveal><h2>Nos valeurs</h2></Reveal><div className="grid g4">{["Sérieux","Réactivité","Qualité","Proximité"].map((v,k)=><Reveal key={v} d={k*120}><div className="val"><h3>{v}</h3></div></Reveal>)}</div></div></section>
- <section className="sec wrap"><Reveal><h2>L'équipe en action</h2></Reveal><div className="gal">{aboutPhotos.map((t,k)=><Reveal key={t} d={(k%3)*100}><Img src={t} alt="Équipe au travail"/></Reveal>)}</div></section></>}
+</>}
 
 function Gallery(){const[z,setZ]=useState(null);return <><Page t="Nos réalisations" p="L'équipe sur plusieurs chantiers."/>
  <section className="sec wrap"><div className="gal">{realPhotos.map((t,k)=><Reveal key={t} d={(k%3)*100}><button className="gb" onClick={()=>setZ(t)}><Img src={t} alt="Chantier"/></button></Reveal>)}</div></section>
